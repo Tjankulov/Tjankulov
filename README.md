@@ -6,7 +6,6 @@ I'm also drawn to cybersecurity and plan to do a master's in it.
 
 - 3D modeling and rendering in Cinema 4D
 - Working towards game development
-- Interested in cybersecurity – planning a master's degree in the field
 - Thesis: prototype of a new website for the Numismatic Society of Slovenia
 
 ## Tech stack
