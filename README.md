@@ -1,6 +1,8 @@
 # Hi, I'm Tadeja
 
-Final-year **Computer Science and Web Technologies** student at the Faculty of Information Studies (FIŠ) in Slovenia, already working in IT. I love combining code and creativity – web development, 3D modeling and, next, game development.
+Final-year **Computer Science and Web Technologies** student at the Faculty of Information Studies (FIŠ) in Slovenia. IT experience in a regulated (GxP) environment – validation documentation and translating business requirements into technical specs for developers. 
+I am interested in web development, 3D modeling and next, game development.
+I'm also drawn to cybersecurity and plan to do a master's in it.
 
 - Final-year student of Computer Science and Web Technologies at FIŠ
 - IT experience in a regulated (GxP) environment – validation documentation in Kneat
